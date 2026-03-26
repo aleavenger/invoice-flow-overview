@@ -163,7 +163,7 @@ Core invoice processing, AI classification, approval workflows, and admin contro
 ## Related Projects
 
 - [Nomus Connector](https://github.com/aleavenger/nomus-connector-overview) — ERP integration layer used for PO validation
-- [PaperclipAI](https://github.com/aleavenger/dev-company-overview) — AI orchestration platform managing development agents
+- [Dev Company](https://github.com/aleavenger/dev-company-overview) — AI-powered autonomous company built on PaperclipAI
 
 ---
 
